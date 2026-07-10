@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E54E9,100:4776E6&height=230&section=header&text=Vithurshan%20Thangavel&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Machine%20Learning&descAlignY=55&descSize=18&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E54E9,100:4776E6&height=230&section=header&text=Vithurshan%20Thangavel&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20%26amp%3B%20Machine%20Learning&descAlignY=55&descSize=18&animation=fadeIn" width="100%" alt="header"/>
 
 <a href="https://www.linkedin.com/in/vithurshan20/">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=8E54E9&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+Full-Stack+Developer;Laravel+%E2%80%A2+Next.js+%E2%80%A2+React+%E2%80%A2+Node.js;Machine+Learning+%26+Computer+Vision;BSc+(Hons)+Computer+Science+%40+Eastern+University" alt="Typing SVG" />
@@ -16,7 +16,6 @@
 - 🎓 **BSc (Hons) Computer Science** — Eastern University, Sri Lanka *(2021 – 2026)*
 - 🧠 Honours thesis: **MetaSkin** — a multimodal skin-lesion classifier (ConvNeXt + custom attention mechanisms) achieving **92.4% top-1 accuracy** on ISIC 2019
 - 🛒 Building **Premier Shop** — a Laravel 12 e-commerce platform, currently migrating to a **Next.js frontend + Laravel API** architecture
-- 📜 Preparing for **AI-102: Azure AI Engineer Associate** certification
 - ⚙️ Core focus: **scalable architectures, clean APIs, and applied deep learning**
 - 📍 Based in **Sri Lanka** 🇱🇰
 - 📫 Reach me at **vithurshanthangavel@gmail.com** or via my [portfolio](https://vithurshanportfolio.vercel.app/)
@@ -128,8 +127,8 @@ A containerized PHP application setup using Docker.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vithu2008-CS&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vithu2008-CS&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" height="165" alt="top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vithu2008-CS&theme=tokyonight" width="49%" alt="stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vithu2008-CS&theme=tokyonight" width="49%" alt="top languages"/>
 
 <br/><br/>
 
@@ -138,10 +137,6 @@ A containerized PHP application setup using Docker.
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vithu2008-CS&theme=tokyo-night&hide_border=true&area=true" width="90%" alt="activity graph"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Vithu2008-CS&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8" width="95%" alt="trophies"/>
 
 </div>
 
